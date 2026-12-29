@@ -1,0 +1,8 @@
+/build/
+/generated/
+/config/
+/screenshots/
+/simulator/msvs/.vs/
+*_backup.touchgfx
+*.vcxproj.user
+*.stackdump

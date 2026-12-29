@@ -1,0 +1,582 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Messages",
+        "Components": [
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "baseContainer1",
+            "Width": 320,
+            "Height": 480,
+            "CustomContainerDefinitionName": "BaseContainer"
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Nodes",
+        "Components": [
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "baseContainer1",
+            "Width": 320,
+            "Height": 480,
+            "CustomContainerDefinitionName": "BaseContainer"
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Map",
+        "Components": [
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "baseContainer1",
+            "Width": 320,
+            "Height": 480,
+            "CustomContainerDefinitionName": "BaseContainer"
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Settings",
+        "Components": [
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "baseContainer1",
+            "Width": 320,
+            "Height": 480,
+            "CustomContainerDefinitionName": "BaseContainer"
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "Widgets",
+        "Components": [
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "baseContainer1",
+            "Width": 320,
+            "Height": 480,
+            "CustomContainerDefinitionName": "BaseContainer"
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "MenuBar",
+        "Y": 424,
+        "Width": 320,
+        "Height": 56,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "menuBg",
+            "Width": 320,
+            "Height": 56,
+            "LockPosition": true,
+            "Color": {
+              "Red": 24,
+              "Green": 36,
+              "Blue": 66
+            }
+          },
+          {
+            "Type": "Container",
+            "Name": "components",
+            "Width": 320,
+            "Height": 56,
+            "LockPosition": true,
+            "Components": [
+              {
+                "Type": "FlexButton",
+                "Name": "widgetsBtn",
+                "X": 256,
+                "Width": 64,
+                "Height": 56,
+                "LockPosition": true,
+                "ButtonTrigger": {
+                  "Type": "ClickButtonTrigger"
+                },
+                "ButtonStyles": [
+                  {
+                    "Type": "ImageButtonStyle",
+                    "X": 16,
+                    "Y": 12,
+                    "ImageReleased": "menu\\menu_widgets_inactive.png",
+                    "ImagePressed": "menu\\menu_widgets_active.png"
+                  },
+                  {
+                    "Type": "BoxWithBorderButtonStyle",
+                    "Width": 64,
+                    "Height": 56,
+                    "LockToFlexButtonSize": true,
+                    "ColorReleased": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorPressed": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorBorderReleased": {
+                      "Green": 51,
+                      "Blue": 102
+                    },
+                    "ColorBorderPressed": {
+                      "Red": 51,
+                      "Green": 102,
+                      "Blue": 153
+                    }
+                  }
+                ]
+              },
+              {
+                "Type": "FlexButton",
+                "Name": "settingsBtn",
+                "X": 192,
+                "Width": 64,
+                "Height": 56,
+                "LockPosition": true,
+                "ButtonTrigger": {
+                  "Type": "ClickButtonTrigger"
+                },
+                "ButtonStyles": [
+                  {
+                    "Type": "ImageButtonStyle",
+                    "X": 16,
+                    "Y": 12,
+                    "ImageReleased": "menu\\menu_settings_inactive.png",
+                    "ImagePressed": "menu\\menu_settings_active.png"
+                  },
+                  {
+                    "Type": "BoxWithBorderButtonStyle",
+                    "Width": 64,
+                    "Height": 56,
+                    "LockToFlexButtonSize": true,
+                    "ColorReleased": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorPressed": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorBorderReleased": {
+                      "Green": 51,
+                      "Blue": 102
+                    },
+                    "ColorBorderPressed": {
+                      "Red": 51,
+                      "Green": 102,
+                      "Blue": 153
+                    }
+                  }
+                ]
+              },
+              {
+                "Type": "FlexButton",
+                "Name": "mapBtn",
+                "X": 128,
+                "Width": 64,
+                "Height": 56,
+                "LockPosition": true,
+                "ButtonTrigger": {
+                  "Type": "ClickButtonTrigger"
+                },
+                "ButtonStyles": [
+                  {
+                    "Type": "ImageButtonStyle",
+                    "X": 16,
+                    "Y": 12,
+                    "ImageReleased": "menu\\menu_map_inactive.png",
+                    "ImagePressed": "menu\\menu_map_active.png"
+                  },
+                  {
+                    "Type": "BoxWithBorderButtonStyle",
+                    "Width": 64,
+                    "Height": 56,
+                    "LockToFlexButtonSize": true,
+                    "ColorReleased": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorPressed": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorBorderReleased": {
+                      "Green": 51,
+                      "Blue": 102
+                    },
+                    "ColorBorderPressed": {
+                      "Red": 51,
+                      "Green": 102,
+                      "Blue": 153
+                    }
+                  }
+                ]
+              },
+              {
+                "Type": "FlexButton",
+                "Name": "nodesBtn",
+                "X": 64,
+                "Width": 64,
+                "Height": 56,
+                "LockPosition": true,
+                "ButtonTrigger": {
+                  "Type": "ClickButtonTrigger"
+                },
+                "ButtonStyles": [
+                  {
+                    "Type": "ImageButtonStyle",
+                    "X": 16,
+                    "Y": 12,
+                    "ImageReleased": "menu\\menu_nodes_inactive.png",
+                    "ImagePressed": "menu\\menu_nodes_active.png"
+                  },
+                  {
+                    "Type": "BoxWithBorderButtonStyle",
+                    "Width": 64,
+                    "Height": 56,
+                    "LockToFlexButtonSize": true,
+                    "ColorReleased": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorPressed": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorBorderReleased": {
+                      "Green": 51,
+                      "Blue": 102
+                    },
+                    "ColorBorderPressed": {
+                      "Red": 51,
+                      "Green": 102,
+                      "Blue": 153
+                    }
+                  }
+                ]
+              },
+              {
+                "Type": "FlexButton",
+                "Name": "messagesBtn",
+                "Width": 64,
+                "Height": 56,
+                "LockPosition": true,
+                "ButtonTrigger": {
+                  "Type": "ClickButtonTrigger"
+                },
+                "ButtonStyles": [
+                  {
+                    "Type": "ImageButtonStyle",
+                    "X": 16,
+                    "Y": 12,
+                    "ImageReleased": "menu\\menu_messages_inactive.png",
+                    "ImagePressed": "menu\\menu_messages_active.png"
+                  },
+                  {
+                    "Type": "BoxWithBorderButtonStyle",
+                    "Width": 64,
+                    "Height": 56,
+                    "LockToFlexButtonSize": true,
+                    "ColorReleased": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorPressed": {
+                      "Red": 24,
+                      "Green": 36,
+                      "Blue": 66
+                    },
+                    "ColorBorderReleased": {
+                      "Green": 51,
+                      "Blue": 102
+                    },
+                    "ColorBorderPressed": {
+                      "Red": 51,
+                      "Green": 102,
+                      "Blue": 153
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "openMessages",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "messagesBtn"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Messages"
+            }
+          },
+          {
+            "InteractionName": "openNodes",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "nodesBtn"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Nodes"
+            }
+          },
+          {
+            "InteractionName": "openMap",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "mapBtn"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Map"
+            }
+          },
+          {
+            "InteractionName": "openSettings",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "settingsBtn"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Settings"
+            }
+          },
+          {
+            "InteractionName": "openWidgets",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "widgetsBtn"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "Widgets"
+            }
+          }
+        ]
+      },
+      {
+        "Name": "HeaderBar",
+        "Width": 320,
+        "Height": 44,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "headerBg",
+            "Width": 320,
+            "Height": 44,
+            "LockPosition": true,
+            "Color": {
+              "Red": 24,
+              "Green": 36,
+              "Blue": 66
+            }
+          },
+          {
+            "Type": "Container",
+            "Name": "components",
+            "Width": 320,
+            "Height": 44,
+            "Components": [
+              {
+                "Type": "TextArea",
+                "Name": "headerTitle",
+                "X": 10,
+                "Y": 9,
+                "Width": 200,
+                "Height": 28,
+                "TextId": "__SingleUse_JEDD",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "Wildcard1": {
+                  "UseBuffer": true,
+                  "BufferSize": 20
+                },
+                "WideTextAction": 5
+              },
+              {
+                "Type": "DigitalClock",
+                "Name": "headerTime",
+                "X": 231,
+                "Y": 12,
+                "Width": 45,
+                "Height": 16,
+                "LockPosition": true,
+                "TextColor": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "TextId": "__SingleUse_59OA",
+                "InitialHour": 23,
+                "InitialMinute": 45
+              },
+              {
+                "Type": "Container",
+                "Name": "batteryIndicator",
+                "X": 276,
+                "Width": 44,
+                "Height": 44,
+                "LockPosition": true,
+                "Components": [
+                  {
+                    "Type": "Image",
+                    "Name": "batteryEmpty",
+                    "Width": 44,
+                    "Height": 44,
+                    "RelativeFilename": "battery\\battery_empty.png"
+                  },
+                  {
+                    "Type": "Image",
+                    "Name": "batteryLow",
+                    "Width": 44,
+                    "Height": 44,
+                    "RelativeFilename": "battery\\battery_low.png"
+                  },
+                  {
+                    "Type": "Image",
+                    "Name": "batteryMedium",
+                    "Width": 44,
+                    "Height": 44,
+                    "RelativeFilename": "battery\\battery_medium.png"
+                  },
+                  {
+                    "Type": "Image",
+                    "Name": "batteryFull",
+                    "Width": 44,
+                    "Height": 44,
+                    "RelativeFilename": "battery\\battery_full.png"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "BaseContainer",
+        "Width": 320,
+        "Height": 480,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "baseBg",
+            "Width": 320,
+            "Height": 480,
+            "Color": {
+              "Red": 8,
+              "Green": 16,
+              "Blue": 33
+            }
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "headerBar",
+            "Width": 320,
+            "Height": 44,
+            "CustomContainerDefinitionName": "HeaderBar"
+          },
+          {
+            "Type": "CustomContainerInstance",
+            "Name": "menuBar",
+            "Y": 424,
+            "Width": 320,
+            "Height": 56,
+            "CustomContainerDefinitionName": "MenuBar"
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "Name": "SummitProject",
+    "Resolution": {
+      "Width": 320,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "Messages",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "touchgfx",
+    "UIPath": ".",
+    "ApplicationTemplateName": "Simulator",
+    "ApplicationTemplateVersion": "2.0.0",
+    "ApplicationTemplateDescription": "Simulator Application Template",
+    "AvailableColorDepths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      24
+    ],
+    "AvailableLCDs": {
+      "1": "LCD1bpp",
+      "2": "LCD2bpp",
+      "4": "LCD4bpp",
+      "8": "LCD8bpp_ARGB2222",
+      "16": "LCD16bpp",
+      "24": "LCD24bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD24bpp": {
+        "Id": "LCD24bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommand": "",
+    "FlashTargetCommand": "",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "AdditionalFeatures": [
+      "VectorFonts"
+    ]
+  },
+  "Version": "4.27.0",
+  "CreatedBy": "4.27.0"
+}
